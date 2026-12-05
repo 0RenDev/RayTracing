@@ -1,0 +1,2 @@
+C:/Side Projects/RayTracing/build/CMakeFiles/edit_cache.dir
+C:/Side Projects/RayTracing/build/CMakeFiles/rebuild_cache.dir
