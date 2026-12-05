@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Side Projects/RayTracing/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
